@@ -1,0 +1,32 @@
+{
+  "model": "pc_spevlad_s781",
+  "group": "PLACE",
+  "stage": "S-train",
+  "metric": "recall_at_1",
+  "value": 0.9399999976158142,
+  "baseline": 0.7983333468437195,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.8483
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 04:23:15",
+  "extra": {
+    "database": 600,
+    "data": "KITTI Object, synthetic revisit",
+    "seed": 781,
+    "params": 2116656,
+    "light_reimplementation": true,
+    "recall5": 1.0,
+    "simple_reference_recall1": 0.7983333468437195,
+    "train_min": 2.5,
+    "peak_vram_gb": 0.35,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.12378640191257,
+  "last10_loss": 0.020374562919139864,
+  "steps": 5000,
+  "gpu_h": 0.041,
+  "end": "2026-12-30 04:25:44"
+}
