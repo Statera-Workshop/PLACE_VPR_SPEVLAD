@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pc_spevlad_model.pth",
+      "run": "pc_spevlad",
+      "sha256": "483ab05fe797dcf7b7a164315715bc201ad18ddfbe47f6954220ea7644645a8b",
+      "mb": 8.5
+    }
+  ]
+}
